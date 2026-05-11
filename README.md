@@ -1,10 +1,9 @@
 # ai-made-userscripts
  Userscripts I asked Gemini to make for me
 
-# reddit purge recent click
-Deletes the content of the cookie reddit uses to store your recent click,
-essentially getting rid of the "recently viewed" panel on the right on the
-new site.
+# reddit - Doomscrolling without >3d old posts
+Filters out posts that are older than 3 days from the front page for maximum
+doomscrolling experience.
 
 # baha login error redirect
 On baha.com if you use google login and it takes you to a generic error page
